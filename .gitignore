@@ -1,0 +1,21 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Kaggle API token
+kaggle.json
+
+# Large datasets that are downloaded, not stored in the repository
+Projects/01-us-wildfires-analysis/data/*.sqlite
+Projects/01-us-wildfires-analysis/data/*.csv
+Projects/01-us-wildfires-analysis/data/*.zip
+Projects/02-us-flight-delay-analysis-spark/data/
+Projects/05-us-accidents-hypothesis-testing/data/
+
+# OS files
+.DS_Store
+Thumbs.db
